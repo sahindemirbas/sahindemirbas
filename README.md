@@ -14,7 +14,7 @@
 
 <br>
 
-I am Sahin Demirbas, a data analyst and data scientist based in Cremona, Italy. I work on analytical modeling, reusable Python tools, and self-hosted AI agent systems.
+I am Sahin Demirbas, a data analyst and data scientist based in Cremona, Italy (Master in Data Science and AI for Business, Università Cattolica, Milan, 2027). With 6+ years of real-world operations experience, I build analytical models, reusable Python tools, and self-hosted AI agent systems.
 
 ## Start here
 
@@ -62,5 +62,5 @@ I am Sahin Demirbas, a data analyst and data scientist based in Cremona, Italy. 
 ---
 
 <p align="center">
-  <sub>Open to Data Analyst, Data Scientist and Applied AI roles in Italy and remote across Europe.</sub>
+  <sub>Open to Data Analyst, Data Scientist and Applied AI roles and internships in Italy and remote across Europe.</sub>
 </p>
